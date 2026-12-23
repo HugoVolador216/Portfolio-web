@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peluquería Rizos | Peluquería en Illescas</title>
+<meta name="description" content="Peluquería en Illescas: corte, tinte, mechas y peinados. Reserva tu cita por WhatsApp.">
+<style>
+  :root {
+    --negro: #000;
+    --blanco: #fff;
+    --oro: #c9a24b;
+    --oro-oscuro: #846520;
+    --gris: #555;
+    --linea: #e8e0cc;
+    --titulo: Didot, "Bodoni MT", "Playfair Display", Georgia, serif;
+    --texto: "Avenir Next", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+  body { font-family: var(--texto); color: var(--negro); background: var(--blanco); line-height: 1.6; }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--oro); outline-offset: 3px; }
+  h1, h2, h3 { font-family: var(--titulo); font-weight: 400; line-height: 1.15; }
+  h2 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 12px; }
+  .contenedor { width: min(1100px, 100% - 40px); margin: 0 auto; }
+  section { padding: 80px 0; }
+  .intro { color: var(--gris); margin-bottom: 40px; max-width: 55ch; }
+
+  /* Menú */
+  header { position: sticky; top: 0; z-index: 10; background: var(--negro); color: var(--blanco); border-bottom: 1px solid var(--oro); }
+  .barra { display: flex; justify-content: space-between; align-items: center; height: 68px; }
+  .logo { font-family: var(--titulo); font-size: 1.6rem; color: var(--oro); text-decoration: none; }
+  nav ul { display: flex; gap: 28px; list-style: none; }
+  nav a { text-decoration: none; font-size: .95rem; }
+  nav a:hover { color: var(--oro); }
+  .menu-boton { display: none; background: none; border: 1px solid var(--oro); color: var(--oro); padding: 8px 14px; font: inherit; cursor: pointer; }
+
+  /* Inicio */
+  .inicio { background: var(--negro); color: var(--blanco); }
+  .inicio .contenedor { display: grid; grid-template-columns: 1.1fr .9fr; gap: 60px; align-items: center; }
+  .inicio h1 { font-size: clamp(3rem, 8vw, 5.5rem); margin-bottom: 20px; }
+  .inicio p { font-size: 1.2rem; color: #ddd; max-width: 36ch; margin-bottom: 32px; }
+  .arco { border: 1px solid var(--oro); border-radius: 300px 300px 0 0; padding: 14px; }
+  .arco img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 290px 290px 0 0; background: #222; }
+  .boton { display: inline-block; background: var(--oro); color: var(--negro); padding: 15px 30px; text-decoration: none; font-weight: 600; transition: background .2s; }
+  .boton:hover { background: #e0bd6a; }
+
+  /* Servicios */
+  .precios { list-style: none; max-width: 700px; }
+  .precios li { display: flex; align-items: baseline; gap: 12px; padding: 20px 0; border-bottom: 1px solid var(--linea); }
+  .precios h3 { font-size: 1.4rem; }
+  .precios .puntos { flex: 1; border-bottom: 2px dotted var(--oro); }
+  .precios strong { font-family: var(--titulo); font-size: 1.5rem; color: var(--oro-oscuro); white-space: nowrap; }
+
+  /* Galería */
+  .galeria { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .galeria img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: #eee; }
+
+  /* Horario */
+  .horario { background: var(--negro); color: var(--blanco); }
+  .horario .intro { color: #ccc; }
+  table { width: 100%; max-width: 600px; border-collapse: collapse; }
+  th, td { text-align: left; padding: 14px 8px; border-bottom: 1px solid #444; font-weight: 400; vertical-align: top; }
+  td { text-align: right; }
+  tr.hoy th, tr.hoy td { color: var(--oro); font-weight: 700; }
+
+  /* Reserva */
+  .reserva { text-align: center; }
+  .reserva .intro { margin-inline: auto; }
+  .whatsapp { display: inline-flex; align-items: center; justify-content: center; gap: 14px; background: var(--negro); color: var(--blanco); border: 2px solid var(--oro); padding: 22px 40px; font-size: 1.25rem; text-decoration: none; width: min(100%, 460px); }
+  .whatsapp:hover { background: var(--oro); color: var(--negro); }
+  .whatsapp svg { width: 30px; height: 30px; flex: none; }
+
+  /* Mapa y contacto */
+  .donde { border-top: 1px solid var(--linea); }
+  .donde .contenedor { display: grid; grid-template-columns: 1.4fr 1fr; gap: 50px; }
+  iframe { width: 100%; height: 380px; border: 1px solid var(--oro); }
+  address { font-style: normal; }
+  address p { margin-bottom: 18px; }
+  address strong { display: block; font-family: var(--titulo); font-size: 1.2rem; font-weight: 400; color: var(--oro-oscuro); }
+
+  footer { background: var(--negro); color: #bbb; text-align: center; padding: 30px 20px; font-size: .9rem; }
+
+  @media (max-width: 760px) {
+    section { padding: 56px 0; }
+    .menu-boton { display: block; }
+    nav { display: none; position: absolute; top: 68px; left: 0; right: 0; background: var(--negro); border-bottom: 1px solid var(--oro); }
+    nav.abierto { display: block; }
+    nav ul { flex-direction: column; gap: 0; }
+    nav a { display: block; padding: 14px 20px; }
+    .inicio .contenedor, .donde .contenedor { grid-template-columns: 1fr; gap: 40px; }
+    .galeria { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .arco { max-width: 380px; width: 100%; margin: 0 auto; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="contenedor barra">
+    <a href="#inicio" class="logo">Peluquería Rizos</a>
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu">
+      <ul>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#horario">Horario</a></li>
+        <li><a href="#reservar">Reservar</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="inicio" id="inicio">
+    <div class="contenedor">
+      <div>
+        <h1>Peluquería Rizos</h1>
+        <p>Tu pelo, como a ti te gusta. Corte y color en el centro de Illescas.</p>
+        <a class="boton" href="#reservar">Reservar cita</a>
+      </div>
+      <div class="arco">
+        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80" alt="Melena cuidada después de peinar">
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios">
+    <div class="contenedor">
+      <h2>Servicios y precios</h2>
+      <p class="intro">Precios claros, sin sorpresas. Si tienes dudas con el color, te asesoramos antes de empezar.</p>
+      <ul class="precios">
+        <li><h3>Corte mujer</h3><span class="puntos"></span><strong>18 €</strong></li>
+        <li><h3>Corte hombre</h3><span class="puntos"></span><strong>12 €</strong></li>
+        <li><h3>Tinte</h3><span class="puntos"></span><strong>25 €</strong></li>
+        <li><h3>Mechas</h3><span class="puntos"></span><strong>30 €</strong></li>
+        <li><h3>Peinado</h3><span class="puntos"></span><strong>20 €</strong></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="galeria">
+    <div class="contenedor">
+      <h2>Galería</h2>
+      <p class="intro">Un vistazo al salón y a nuestro trabajo.</p>
+      <div class="galeria">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=600&q=80" alt="Interior del salón de peluquería">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=600&q=80" alt="Peluquera secando el pelo a una clienta">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=600&q=80" alt="Corte de pelo de hombre">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=600&q=80" alt="Sillones y espejos del salón">
+      </div>
+    </div>
+  </section>
+
+  <section class="horario" id="horario">
+    <div class="contenedor">
+      <h2>Horario</h2>
+      <p class="intro">El día de hoy aparece marcado en dorado.</p>
+      <table>
+        <tbody>
+          <tr data-dia="1"><th scope="row">Lunes</th><td>10:00-13:30<br>16:00-20:00</td></tr>
+          <tr data-dia="2"><th scope="row">Martes</th><td>10:00-13:30<br>16:00-20:00</td></tr>
+          <tr data-dia="3"><th scope="row">Miércoles</th><td>10:00-13:30<br>16:00-20:00</td></tr>
+          <tr data-dia="4"><th scope="row">Jueves</th><td>10:00-13:30<br>16:00-20:00</td></tr>
+          <tr data-dia="5"><th scope="row">Viernes</th><td>10:00-13:30<br>16:00-20:00</td></tr>
+          <tr data-dia="6"><th scope="row">Sábado</th><td>9:00-14:00</td></tr>
+          <tr data-dia="0"><th scope="row">Domingo</th><td>Cerrado</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="reserva" id="reservar">
+    <div class="contenedor">
+      <h2>Reserva tu cita</h2>
+      <p class="intro">Escríbenos y dinos qué servicio quieres y qué día te viene bien.</p>
+      <a class="whatsapp" href="https://wa.me/34600000000?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Peluquer%C3%ADa%20Rizos" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6z"/>
+          <path d="M8.5 8c0 4 3.5 7.500 7.500 7.500l1-2-2.500-1.200-1 1c-1.500-.6-2.600-1.700-3.200-3.200l1-1L10 6.600z"/>
+        </svg>
+        Reservar por WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <section class="donde" id="contacto">
+    <div class="contenedor">
+      <div>
+        <h2>Dónde estamos</h2>
+        <p class="intro">C. Francisco Guzmán, 21, Illescas (Toledo).</p>
+        <iframe title="Mapa de Peluquería Rizos" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=C.+Francisco+Guzm%C3%A1n,+21,+Illescas,+Toledo&output=embed"></iframe>
+      </div>
+      <address>
+        <h2>Contacto</h2>
+        <p><strong>Teléfono</strong><a href="tel:+34600000000">600 000 000</a></p>
+        <p><strong>Correo</strong><a href="mailto:hola@peluqueriarizos.example">hola@peluqueriarizos.example</a></p>
+        <p><strong>Dirección</strong>C. Francisco Guzmán, 21<br>Illescas (Toledo)</p>
+        <a class="boton" href="https://www.google.com/maps/dir/?api=1&destination=C.+Francisco+Guzm%C3%A1n+21,+Illescas" target="_blank" rel="noopener">Cómo llegar</a>
+      </address>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© <span id="anio">2026</span> Peluquería Rizos. Web de demostración con datos de ejemplo.</p>
+</footer>
+
+<script>
+  // Menú móvil
+  const boton = document.querySelector('.menu-boton');
+  const menu = document.getElementById('menu');
+
+  function cambiarMenu(abrir) {
+    menu.classList.toggle('abierto', abrir);
+    boton.setAttribute('aria-expanded', abrir);
+    boton.textContent = abrir ? 'Cerrar' : 'Menú';
+  }
+
+  boton.addEventListener('click', () => cambiarMenu(!menu.classList.contains('abierto')));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => cambiarMenu(false)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') cambiarMenu(false); });
+
+  // Marcar el día de hoy en el horario
+  const hoy = document.querySelector(`tr[data-dia="${new Date().getDay()}"]`);
+  if (hoy) hoy.classList.add('hoy');
+
+  document.getElementById('anio').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
