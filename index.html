@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hugo | Páginas web para negocios locales</title>
+<meta name="description" content="Hago páginas web sencillas para negocios locales. Desde 90 €, listas en 2 días y con botón de WhatsApp.">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: "Avenir Next", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #fff; color: #000; line-height: 1.5; }
+  .contenedor { width: min(1050px, 100% - 40px); margin: 0 auto; }
+  header { padding: 72px 0 48px; }
+  .nombre { font-size: 1.3rem; margin-bottom: 14px; }
+  h1 { font-size: clamp(2.3rem, 7vw, 4.2rem); line-height: 1.08; letter-spacing: -.02em; max-width: 15ch; }
+  .tarjetas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding-bottom: 72px; }
+  .tarjeta { display: flex; flex-direction: column; border: 1px solid #000; color: inherit; text-decoration: none; }
+  .tarjeta img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #eee; filter: grayscale(1); transition: filter .25s; }
+  .texto { padding: 20px; flex: 1; display: flex; flex-direction: column; gap: 8px; }
+  h2 { font-size: 1.3rem; }
+  .ver { margin-top: auto; padding-top: 8px; text-decoration: underline; font-weight: 600; }
+  .tarjeta:hover img, .tarjeta:focus-visible img { filter: none; }
+  a:focus-visible { outline: 3px solid #000; outline-offset: 4px; }
+  footer { background: #000; color: #fff; text-align: center; padding: 64px 20px; }
+  footer p { font-size: clamp(1.3rem, 3.5vw, 1.9rem); max-width: 28ch; margin: 0 auto 28px; }
+  .whatsapp { display: inline-block; background: #fff; color: #000; padding: 18px 32px; font-size: 1.15rem; font-weight: 700; text-decoration: none; width: min(100%, 380px); }
+  .whatsapp:hover { background: #ddd; }
+  footer a:focus-visible { outline-color: #fff; }
+  @media (max-width: 760px) {
+    header { padding: 48px 0 32px; }
+    .tarjetas { grid-template-columns: 1fr; max-width: 440px; }
+    .tarjeta img { filter: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="contenedor">
+  <p class="nombre">Hola, soy Hugo.</p>
+  <h1>Hago páginas web sencillas para negocios locales</h1>
+</header>
+
+<main class="contenedor tarjetas">
+  <a class="tarjeta" href="peluqueria-rizos_15_a0gh.html">
+    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=600&q=80" alt="Interior de una peluquería">
+    <div class="texto">
+      <h2>Peluquería Rizos</h2>
+      <p>Servicios, precios y reserva de cita por WhatsApp.</p>
+      <span class="ver">Ver ejemplo</span>
+    </div>
+  </a>
+  <a class="tarjeta" href="bar-la-terraza_16_t9xx.html">
+    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=600&q=80" alt="Terraza de un restaurante">
+    <div class="texto">
+      <h2>Bar La Terraza</h2>
+      <p>La carta, el horario y las reservas, todo a mano.</p>
+      <span class="ver">Ver ejemplo</span>
+    </div>
+  </a>
+  <a class="tarjeta" href="la-tienda-de-lucero_17_wo44.html">
+    <img src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a?auto=format&fit=crop&w=600&q=80" alt="Regalos envueltos">
+    <div class="texto">
+      <h2>La Tienda de Lucero</h2>
+      <p>Un escaparate de productos con pedidos por WhatsApp.</p>
+      <span class="ver">Ver ejemplo</span>
+    </div>
+  </a>
+</main>
+
+<footer>
+  <p>Páginas web desde 90 €, listas en 2 días, con botón de WhatsApp</p>
+  <a class="whatsapp" href="https://wa.me/34651124608?text=Hola%20Hugo%2C%20quiero%20una%20web%20para%20mi%20negocio" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
+</footer>
+
+</body>
+</html>
