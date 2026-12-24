@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gimnasio Activa | Entrena en Aranjuez</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, Arial, sans-serif; color: #1a1a1a; line-height: 1.6; background: #f7f7f5; }
+header { background: #111827; color: #fff; padding: 48px 20px; text-align: center; }
+header h1 { font-size: 2.4rem; margin-bottom: 8px; }
+header p { font-size: 1.15rem; color: #d1d5db; max-width: 560px; margin: 0 auto 20px; }
+.btn { display: inline-block; background: #16a34a; color: #fff; padding: 13px 26px; border-radius: 999px; text-decoration: none; font-weight: 700; }
+.btn:hover { background: #15803d; }
+section { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+h2 { font-size: 1.7rem; margin-bottom: 16px; color: #111827; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.card { background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 20px; }
+.card h3 { margin-bottom: 6px; }
+.price { font-size: 1.5rem; font-weight: 800; color: #16a34a; }
+table { width: 100%; background: #fff; border-collapse: collapse; border-radius: 14px; overflow: hidden; }
+th, td { padding: 12px; text-align: left; border-bottom: 1px solid #e5e7eb; }
+th { background: #111827; color: #fff; }
+.info { background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 20px; }
+footer { background: #111827; color: #d1d5db; text-align: center; padding: 24px 20px; }
+footer a { color: #fff; }
+@media (max-width: 600px) { header h1 { font-size: 1.9rem; } }
+</style>
+</head>
+<body>
+<header>
+<h1>Gimnasio Activa</h1>
+<p>Entrena a tu ritmo, con clases en grupo y un entrenador que te conoce por tu nombre. Primera clase gratis.</p>
+<a class="btn" href="https://wa.me/34651124608?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20gimnasio">Reserva tu primera clase gratis</a>
+</header>
+
+<section>
+<h2>Clases</h2>
+<div class="cards">
+<div class="card"><h3>Fuerza y musculación</h3><p>Sala equipada con máquinas, peso libre y zona funcional. Rutina adaptada a tu nivel.</p></div>
+<div class="card"><h3>Clases en grupo</h3><p>Spinning, pilates, yoga y entrenamiento funcional. Grupos reducidos, máximo 15 personas.</p></div>
+<div class="card"><h3>Entrenador personal</h3><p>Plan de entrenamiento y nutrición a tu medida, con seguimiento cada mes.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Horarios</h2>
+<table>
+<tr><th>Día</th><th>Mañana</th><th>Tarde</th></tr>
+<tr><td>Lunes a viernes</td><td>07:00 a 13:00</td><td>16:00 a 22:00</td></tr>
+<tr><td>Sábado</td><td>09:00 a 14:00</td><td>Cerrado</td></tr>
+<tr><td>Domingo</td><td colspan="2">Cerrado</td></tr>
+</table>
+</section>
+
+<section>
+<h2>Precios</h2>
+<div class="cards">
+<div class="card"><h3>Mensual</h3><p class="price">35 €/mes</p><p>Acceso libre a la sala y a todas las clases en grupo.</p></div>
+<div class="card"><h3>Trimestral</h3><p class="price">90 €</p><p>Lo mismo que el mensual, con un mes de regalo en la cuota.</p></div>
+<div class="card"><h3>Bono 10 clases</h3><p class="price">60 €</p><p>Para venir cuando quieras, sin cuota fija. Caduca a los 3 meses.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Dónde estamos</h2>
+<div class="info">
+<p><strong>Dirección:</strong> Calle del Foso, 12, Aranjuez</p>
+<p><strong>Teléfono y WhatsApp:</strong> 651 124 608</p>
+<p><strong>Horario de recepción:</strong> lunes a viernes, de 09:00 a 13:00 y de 17:00 a 21:00</p>
+<p>Ven a verlo sin compromiso, la primera clase es gratis y no tienes que traer nada, solo ropa cómoda.</p>
+<p style="margin-top:16px;"><a class="btn" href="https://wa.me/34651124608?text=Hola%2C%20quiero%20probar%20una%20clase%20gratis">Quiero probar una clase gratis</a></p>
+</div>
+</section>
+
+<footer>
+<p>Gimnasio Activa, Aranjuez · Ejemplo de página web para un gimnasio local</p>
+<p><a href="https://hugovolador216.github.io/Portfolio-web/">Ver más ejemplos de webs</a></p>
+</footer>
+</body>
+</html>
