@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bar La Terraza | Restaurante en Aranjuez</title>
+<meta name="description" content="Bar restaurante en Aranjuez con cocina casera y terraza. Consulta la carta y reserva por WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍺</text></svg>">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://hugovolador216.github.io/Portfolio-web/bar-la-terraza_16_t9xx.html">
+<meta property="og:title" content="Bar La Terraza | Restaurante en Aranjuez">
+<meta property="og:description" content="Bar restaurante en Aranjuez con cocina casera y terraza. Consulta la carta y reserva por WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=80">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bar La Terraza | Restaurante en Aranjuez">
+<meta name="twitter:description" content="Bar restaurante en Aranjuez con cocina casera y terraza. Consulta la carta y reserva por WhatsApp.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=80">
+<style>
+  :root {
+    --crema: #fbf3e4;
+    --crema-oscura: #f2e4cb;
+    --marron: #4a2c1a;
+    --texto-suave: #6e5240;
+    --naranja: #e8751a;
+    --naranja-oscuro: #a94f08;
+    --titulo: "Cooper Black", Rockwell, "Bookman Old Style", Georgia, serif;
+    --texto: "Trebuchet MS", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+  body { font-family: var(--texto); color: var(--marron); background: var(--crema); line-height: 1.6; }
+  img { display: block; max-width: 100%; background: var(--crema-oscura); }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--naranja); outline-offset: 3px; }
+  h1, h2, h3 { font-family: var(--titulo); line-height: 1.15; }
+  h2 { font-size: clamp(2rem, 5vw, 2.8rem); margin-bottom: 10px; }
+  .contenedor { width: min(1100px, 100% - 40px); margin: 0 auto; }
+  section { padding: 76px 0; }
+  .intro { color: var(--texto-suave); margin-bottom: 36px; max-width: 55ch; }
+  .alterna { background: var(--crema-oscura); }
+
+  header { position: sticky; top: 0; z-index: 10; background: var(--marron); color: var(--crema); }
+  .barra { display: flex; justify-content: space-between; align-items: center; height: 68px; }
+  .logo { font-family: var(--titulo); font-size: 1.4rem; text-decoration: none; }
+  nav ul { display: flex; gap: 26px; list-style: none; }
+  nav a { text-decoration: none; }
+  nav a:hover { color: #ffab5e; }
+  .menu-boton { display: none; background: none; border: 2px solid var(--naranja); border-radius: 30px; color: var(--crema); padding: 6px 16px; font: inherit; cursor: pointer; }
+
+  .inicio { min-height: 82vh; display: flex; align-items: flex-end; padding: 60px 0; color: #fff;
+    background: linear-gradient(rgba(40,20,8,.25), rgba(40,20,8,.85)),
+      url("https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1600&q=80") center / cover, var(--marron); }
+  .inicio h1 { font-size: clamp(3rem, 10vw, 6rem); margin-bottom: 14px; }
+  .inicio p { font-size: 1.2rem; max-width: 40ch; margin-bottom: 28px; }
+  .botones { display: flex; flex-wrap: wrap; gap: 14px; }
+  .boton { display: inline-block; padding: 14px 28px; border-radius: 40px; border: 2px solid var(--naranja); background: var(--naranja); color: #2b1608; font-weight: 700; text-decoration: none; }
+  .boton.hueco { background: transparent; color: #fff; }
+
+  .carta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px; }
+  .carta h3 { font-size: 1.6rem; color: var(--naranja-oscuro); padding-bottom: 10px; border-bottom: 3px solid var(--naranja); }
+  .carta ul { list-style: none; }
+  .carta li { display: flex; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px dashed #c9ac86; }
+  .carta small { display: block; color: var(--texto-suave); font-size: .9rem; }
+  .carta b { white-space: nowrap; }
+
+  .platos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .platos figure img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 6px solid #fff; }
+  .platos figcaption { text-align: center; margin-top: 10px; font-weight: 700; }
+
+  table { width: 100%; max-width: 620px; border-collapse: collapse; }
+  th, td { text-align: left; padding: 14px 10px; border-bottom: 1px solid #c9ac86; font-weight: 400; }
+  td { text-align: right; }
+  tr.hoy { background: var(--naranja); color: #2b1608; font-weight: 700; }
+  tr.hoy th { font-weight: 700; }
+
+  .reserva { background: var(--naranja); color: #2b1608; text-align: center; }
+  .reserva p { margin: 0 auto 30px; max-width: 45ch; }
+  .whatsapp { display: inline-block; background: var(--marron); color: var(--crema); padding: 22px 30px; border-radius: 60px; font-size: 1.3rem; font-weight: 700; text-decoration: none; width: min(100%, 440px); }
+  .whatsapp:hover { background: #2b1608; }
+  .reserva a:focus-visible { outline-color: var(--marron); }
+
+  .donde { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; }
+  iframe { width: 100%; height: 380px; border: 0; border-radius: 16px; }
+  address { font-style: normal; }
+  address p { margin-bottom: 18px; }
+  address strong { display: block; color: var(--naranja-oscuro); }
+
+  footer { background: var(--marron); color: var(--crema); text-align: center; padding: 28px 20px; font-size: .9rem; }
+
+  @media (max-width: 860px) {
+    .carta, .donde { grid-template-columns: 1fr; }
+    .platos { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 760px) {
+    section { padding: 54px 0; }
+    .menu-boton { display: block; }
+    nav { display: none; position: absolute; top: 68px; left: 0; right: 0; background: var(--marron); border-top: 1px solid var(--naranja); }
+    nav.abierto { display: block; }
+    nav ul { flex-direction: column; gap: 0; }
+    nav a { display: block; padding: 14px 20px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="contenedor barra">
+    <a href="#inicio" class="logo">Bar La Terraza</a>
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu">
+      <ul>
+        <li><a href="#carta">Carta</a></li>
+        <li><a href="#platos">Platos</a></li>
+        <li><a href="#horario">Horario</a></li>
+        <li><a href="#reservar">Reservar</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="inicio" id="inicio">
+    <div class="contenedor">
+      <h1>Bar La Terraza</h1>
+      <p>Cocina casera, cañas bien tiradas y mesa al aire libre en Aranjuez.</p>
+      <div class="botones">
+        <a class="boton" href="#reservar">Reservar mesa</a>
+        <a class="boton hueco" href="#carta">Ver la carta</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="carta">
+    <div class="contenedor">
+      <h2>La carta</h2>
+      <p class="intro">Producto de temporada y raciones para compartir. Pregúntanos por los alérgenos.</p>
+      <div class="carta">
+        <div>
+          <h3>Entrantes</h3>
+          <ul>
+            <li><span>Croquetas de jamón<small>8 unidades</small></span><b>9 €</b></li>
+            <li><span>Espárragos de Aranjuez<small>A la plancha, en temporada</small></span><b>11 €</b></li>
+            <li><span>Patatas bravas<small>Con salsa casera</small></span><b>7 €</b></li>
+            <li><span>Ensalada de la huerta<small>Tomate, cebolleta y bonito</small></span><b>8,50 €</b></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Principales</h3>
+          <ul>
+            <li><span>Secreto ibérico<small>Con patatas panaderas</small></span><b>15 €</b></li>
+            <li><span>Bacalao al horno<small>Sobre pisto manchego</small></span><b>16 €</b></li>
+            <li><span>Arroz meloso de setas<small>Mínimo 2 personas, precio por persona</small></span><b>13 €</b></li>
+            <li><span>Hamburguesa de la casa<small>Ternera, queso y cebolla</small></span><b>11,50 €</b></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Postres</h3>
+          <ul>
+            <li><span>Fresón de Aranjuez con nata<small>En temporada</small></span><b>5 €</b></li>
+            <li><span>Tarta de queso<small>Hecha en el día</small></span><b>5,50 €</b></li>
+            <li><span>Flan de huevo<small>Receta de siempre</small></span><b>4 €</b></li>
+            <li><span>Torrija caramelizada<small>Con helado de vainilla</small></span><b>5,50 €</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alterna" id="platos">
+    <div class="contenedor">
+      <h2>De nuestra cocina</h2>
+      <p class="intro">Algunas de las cosas que salen a la mesa.</p>
+      <div class="platos">
+        <figure><img loading="lazy" src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=500&q=80" alt="Bol de ensalada fresca"><figcaption>Ensaladas</figcaption></figure>
+        <figure><img loading="lazy" src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80" alt="Carne a la brasa"><figcaption>Carnes</figcaption></figure>
+        <figure><img loading="lazy" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=500&q=80" alt="Plato de carne con guarnición"><figcaption>Platos del día</figcaption></figure>
+        <figure><img loading="lazy" src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=500&q=80" alt="Postre dulce"><figcaption>Postres</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="horario">
+    <div class="contenedor">
+      <h2>Horario</h2>
+      <p class="intro">El día de hoy aparece resaltado.</p>
+      <table>
+        <tbody>
+          <tr data-dia="1"><th scope="row">Lunes</th><td>Cerrado</td></tr>
+          <tr data-dia="2"><th scope="row">Martes</th><td>12:00-16:30 y 20:00-23:30</td></tr>
+          <tr data-dia="3"><th scope="row">Miércoles</th><td>12:00-16:30 y 20:00-23:30</td></tr>
+          <tr data-dia="4"><th scope="row">Jueves</th><td>12:00-16:30 y 20:00-23:30</td></tr>
+          <tr data-dia="5"><th scope="row">Viernes</th><td>12:00-16:30 y 20:00-00:30</td></tr>
+          <tr data-dia="6"><th scope="row">Sábado</th><td>12:00-00:30</td></tr>
+          <tr data-dia="0"><th scope="row">Domingo</th><td>12:00-17:00</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="reserva" id="reservar">
+    <div class="contenedor">
+      <h2>Reserva tu mesa</h2>
+      <p>Dinos el día, la hora y cuántos sois. Te confirmamos por WhatsApp.</p>
+      <a class="whatsapp" href="https://wa.me/34600000000?text=Hola%2C%20quiero%20reservar%20una%20mesa%20en%20Bar%20La%20Terraza" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="contenedor donde">
+      <div>
+        <h2>Dónde estamos</h2>
+        <p class="intro">Plaza de la Constitución, Aranjuez (Madrid).</p>
+        <iframe title="Mapa de Bar La Terraza" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Plaza+de+la+Constituci%C3%B3n,+Aranjuez&output=embed"></iframe>
+      </div>
+      <address>
+        <h2>Contacto</h2>
+        <p><strong>Teléfono</strong><a href="tel:+34600000000">600 000 000</a></p>
+        <p><strong>Correo</strong><a href="mailto:hola@barlaterraza.example">hola@barlaterraza.example</a></p>
+        <p><strong>Dirección</strong>Plaza de la Constitución<br>Aranjuez (Madrid)</p>
+        <a class="boton" href="https://www.google.com/maps/dir/?api=1&destination=Plaza+de+la+Constituci%C3%B3n,+Aranjuez" target="_blank" rel="noopener">Cómo llegar</a>
+      </address>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© <span id="anio">2026</span> Bar La Terraza. Web de demostración con datos de ejemplo.</p>
+</footer>
+
+<script>
+  const boton = document.querySelector('.menu-boton');
+  const menu = document.getElementById('menu');
+
+  function cambiarMenu(abrir) {
+    menu.classList.toggle('abierto', abrir);
+    boton.setAttribute('aria-expanded', abrir);
+    boton.textContent = abrir ? 'Cerrar' : 'Menú';
+  }
+
+  boton.addEventListener('click', () => cambiarMenu(!menu.classList.contains('abierto')));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => cambiarMenu(false)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') cambiarMenu(false); });
+
+  const hoy = document.querySelector(`tr[data-dia="${new Date().getDay()}"]`);
+  if (hoy) hoy.classList.add('hoy');
+
+  document.getElementById('anio').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+ * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: "Avenir Next", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #fff; color: #000; line-height: 1.5; }
+  .contenedor { width: min(1050px, 100% - 40px); margin: 0 auto; }
+
+  header { padding: 72px 0 48px; text-align: center; }
+  .nombre { font-size: 1.3rem; margin-bottom: 14px; }
+  h1 { font-size: clamp(2.3rem, 7vw, 4.2rem); line-height: 1.08; letter-spacing: -.02em; max-width: 60ch; margin: 0 auto 12px; }
+  .subtitulo { font-size: 1.1rem; color: #333; max-width: 50ch; margin: 0 auto; }
+
+  .tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; padding: 48px 0; }
+  .tarjeta { display: flex; flex-direction: column; border: 1px solid #000; color: inherit; text-decoration: none; }
+  .tarjeta img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #eee; filter: grayscale(1); transition: filter .25s; }
+  .texto { padding: 20px; flex: 1; display: flex; flex-direction: column; gap: 8px; }
+  h2 { font-size: 1.3rem; }
+  .ver { margin-top: auto; padding-top: 8px; text-decoration: underline; font-weight: 600; }
+  .tarjeta:hover img, .tarjeta:focus-visible img { filter: none; }
+  a:focus-visible { outline: 3px solid #000; outline-offset: 4px; }
+
+  .precios { padding: 48px 0; background: #f9f9f9; }
+  .precios h2 { text-align: center; margin-bottom: 32px; }
+  .grid-precios { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+  .plan { border: 1px solid #000; padding: 24px; border-radius: 8px; }
+  .plan.destacado { border: 2px solid #000; background: #000; color: #fff; }
+  .plan.destacado h3, .plan.destacado p, .plan.destacado li, .plan.destacado .etiqueta { color: #fff; }
+  .plan.destacado ul li { color: #fff; }
+  .plan.destacado .nota { color: #ccc; font-size: .9rem; }
+  .plan h3 { font-size: 1.4rem; margin-bottom: 12px; }
+  .plan ul { list-style: none; margin-bottom: 16px; }
+  .plan ul li { margin-bottom: 8px; padding-left: 20px; position: relative; }
+  .plan ul li::before { content: "✓"; position: absolute; left: 0; color: #000; }
+  .plan.destacado ul li::before { color: #fff; }
+  .etiqueta { font-size: .85rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 8px; display: block; }
+  .nota { font-size: .85rem; color: #666; margin-top: 12px; }
+  .cta { display: inline-block; background: #000; color: #fff; padding: 14px 24px; text-decoration: none; font-weight: 600; border-radius: 6px; text-align: center; width: 100%; }
+  .cta.whatsapp { background: #25d366; }
+  .cta.email { background: #333; margin-top: 10px; }
+  .cta:hover { opacity: .9; }
+
+  .quien-soy { padding: 48px 0; }
+  .contenido-quien { max-width: 600px; margin: 0 auto; text-align: center; }
+  .quien-soy h2 { text-align: center; margin-bottom: 16px; }
+
+  .testimonios { padding: 48px 0; text-align: center; }
+  .testimonios h2 { margin-bottom: 16px; }
+  .sin-testimonios { color: #666; font-style: italic; }
+
+  .contacto { padding: 48px 0; text-align: center; }
+  .contacto h2 { margin-bottom: 16px; }
+  .botones-contacto { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 16px; }
+  .redes a { color: #000; text-decoration: underline; }
+
+  footer { background: #000; color: #fff; text-align: center; padding: 48px 20px; }
+  footer a { color: #fff; text-decoration: underline; }
+
+  .aviso-demo { font-size: .8rem; color: #888; text-align: center; margin-top: 16px; font-style: italic; }
+
+  @media (max-width: 760px) {
+    .tarjetas { grid-template-columns: 1fr; max-width: 440px; margin: 0 auto; }
+  }
+
