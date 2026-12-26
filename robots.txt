@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hugovolador216.github.io/Portfolio-web/sitemap.xml
